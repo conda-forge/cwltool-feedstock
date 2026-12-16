@@ -1,6 +1,6 @@
 {% set name = "cwltool" %}
-{% set version = "3.3.20261106131234" %}
-{% set sha256 = "a69be4f0f90a16e9ebb2674844610528a76811c4725e8c457138c98e9c6edde2" %}
+{% set version = "3.3.20261216133330" %}
+{% set sha256 = "88d8a782ae74fb1d4051b3f002b55d168a44921dd9042baf055d4309428c8b52" %}
 package:
   name: cwltool
   version: {{ version }}
